@@ -143,8 +143,16 @@
       "words": 1084,
       "readMinutes": 7,
       "illustration": "assets/chapter-18.png"
+    },
+    {
+      "file": "chapters/19.md",
+      "title": "Про фотосессии и гордость",
+      "date": "2026-11-29",
+      "words": 840,
+      "readMinutes": 5,
+      "illustration": "assets/chapter-19.png"
     }
   ],
-  "totalWords": 11641,
-  "totalReadMinutes": 65
+  "totalWords": 12481,
+  "totalReadMinutes": 70
 }
