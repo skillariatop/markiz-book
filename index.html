@@ -71,8 +71,7 @@
       position: sticky;
       top: 0;
       height: 100vh;
-      display: flex;
-      flex-direction: column;
+      display: block;
     }
     .brand {
       display: flex;
@@ -458,7 +457,7 @@
     /* Mobile */
     @media (max-width: 1024px) {
       .app { flex-direction: column; }
-      aside { width: 100%; height: auto; position: relative; border-right: none; border-bottom: 1px solid var(--border); padding: 1.5rem; flex-direction: row; flex-wrap: wrap; gap: 1.5rem; align-items: flex-start; }
+      aside { display: flex; width: 100%; height: auto; position: relative; border-right: none; border-bottom: 1px solid var(--border); padding: 1.5rem; flex-direction: row; flex-wrap: wrap; gap: 1.5rem; align-items: flex-start; }
       .brand { margin-bottom: 0; padding-bottom: 0; border-bottom: none; flex-shrink: 0; }
       .brand::after { display: none; }
       .toc-section { flex: 1; min-width: 280px; }
