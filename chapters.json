@@ -151,8 +151,16 @@
       "words": 915,
       "readMinutes": 6,
       "illustration": "assets/chapter-19.png"
+    },
+    {
+      "file": "chapters/20.md",
+      "title": "Про возраст и седые усы",
+      "date": "2026-11-30",
+      "words": 905,
+      "readMinutes": 6,
+      "illustration": "assets/chapter-20.png"
     }
   ],
-  "totalWords": 12481,
-  "totalReadMinutes": 70
+  "totalWords": 13461,
+  "totalReadMinutes": 77
 }
