@@ -159,8 +159,16 @@
       "words": 905,
       "readMinutes": 6,
       "illustration": "assets/chapter-20.png"
+    },
+    {
+      "file": "chapters/21.md",
+      "title": "Про мечты и мурлыканье во сне",
+      "date": "2026-12-01",
+      "words": 1055,
+      "readMinutes": 6,
+      "illustration": "assets/chapter-21.png"
     }
   ],
-  "totalWords": 13461,
-  "totalReadMinutes": 77
+  "totalWords": 14516,
+  "totalReadMinutes": 83
 }
