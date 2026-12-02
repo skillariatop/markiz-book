@@ -167,8 +167,16 @@
       "words": 1055,
       "readMinutes": 6,
       "illustration": "assets/chapter-21.png"
+    },
+    {
+      "file": "chapters/22.md",
+      "title": "Про клавиатуру как трон",
+      "date": "2026-12-02",
+      "words": 913,
+      "readMinutes": 6,
+      "illustration": "assets/chapter-22.png"
     }
   ],
-  "totalWords": 14516,
-  "totalReadMinutes": 83
+  "totalWords": 15429,
+  "totalReadMinutes": 89
 }
