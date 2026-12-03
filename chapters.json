@@ -175,8 +175,16 @@
       "words": 913,
       "readMinutes": 6,
       "illustration": "assets/chapter-22.png"
+    },
+    {
+      "file": "chapters/23.md",
+      "title": "Про пустой лоток и принципы",
+      "date": "2026-12-03",
+      "words": 759,
+      "readMinutes": 5,
+      "illustration": "assets/chapter-23.png"
     }
   ],
-  "totalWords": 15429,
-  "totalReadMinutes": 89
+  "totalWords": 16188,
+  "totalReadMinutes": 94
 }
