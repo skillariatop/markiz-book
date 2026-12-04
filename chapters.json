@@ -183,8 +183,16 @@
       "words": 759,
       "readMinutes": 5,
       "illustration": "assets/chapter-23.png"
+    },
+    {
+      "file": "chapters/24.md",
+      "title": "Про полку над шкафом и свободу",
+      "date": "2026-12-04",
+      "words": 1027,
+      "readMinutes": 6,
+      "illustration": "assets/chapter-24.png"
     }
   ],
-  "totalWords": 16188,
-  "totalReadMinutes": 94
+  "totalWords": 17215,
+  "totalReadMinutes": 100
 }
