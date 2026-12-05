@@ -191,8 +191,16 @@
       "words": 1027,
       "readMinutes": 6,
       "illustration": "assets/chapter-24.png"
+    },
+    {
+      "file": "chapters/25.md",
+      "title": "Про возвращение домой и радость",
+      "date": "2026-12-05",
+      "words": 1024,
+      "readMinutes": 6,
+      "illustration": "assets/chapter-25.png"
     }
   ],
-  "totalWords": 17215,
-  "totalReadMinutes": 100
+  "totalWords": 18239,
+  "totalReadMinutes": 106
 }
