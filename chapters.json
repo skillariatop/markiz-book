@@ -199,8 +199,16 @@
       "words": 1024,
       "readMinutes": 6,
       "illustration": "assets/chapter-25.png"
+    },
+    {
+      "file": "chapters/26.md",
+      "title": "Про комок шерсти и заботу",
+      "date": "2026-12-06",
+      "words": 946,
+      "readMinutes": 6,
+      "illustration": "assets/chapter-26.png"
     }
   ],
-  "totalWords": 18239,
-  "totalReadMinutes": 106
+  "totalWords": 19185,
+  "totalReadMinutes": 112
 }
