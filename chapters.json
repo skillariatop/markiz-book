@@ -215,8 +215,16 @@
       "words": 947,
       "readMinutes": 6,
       "illustration": "assets/chapter-27.png"
+    },
+    {
+      "file": "chapters/28.md",
+      "title": "Про лазерный указатель и погоню",
+      "date": "2026-12-08",
+      "words": 924,
+      "readMinutes": 6,
+      "illustration": "assets/chapter-28.png"
     }
   ],
-  "totalWords": 20132,
-  "totalReadMinutes": 118
+  "totalWords": 21056,
+  "totalReadMinutes": 124
 }
