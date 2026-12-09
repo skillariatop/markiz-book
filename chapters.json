@@ -223,8 +223,16 @@
       "words": 924,
       "readMinutes": 6,
       "illustration": "assets/chapter-28.png"
+    },
+    {
+      "file": "chapters/29.md",
+      "title": "Про мытьё окон и прозрачность",
+      "date": "2026-12-09",
+      "words": 782,
+      "readMinutes": 5,
+      "illustration": "assets/chapter-29.png"
     }
   ],
-  "totalWords": 21056,
-  "totalReadMinutes": 124
+  "totalWords": 21838,
+  "totalReadMinutes": 129
 }
