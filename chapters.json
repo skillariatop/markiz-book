@@ -231,8 +231,16 @@
       "words": 782,
       "readMinutes": 5,
       "illustration": "assets/chapter-29.png"
+    },
+    {
+      "file": "chapters/30.md",
+      "title": "Про первый снег и неверие",
+      "date": "2026-12-10",
+      "words": 761,
+      "readMinutes": 5,
+      "illustration": "assets/chapter-30.png"
     }
   ],
-  "totalWords": 21838,
-  "totalReadMinutes": 129
+  "totalWords": 22599,
+  "totalReadMinutes": 134
 }
