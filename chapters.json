@@ -239,8 +239,16 @@
       "words": 761,
       "readMinutes": 5,
       "illustration": "assets/chapter-30.png"
+    },
+    {
+      "file": "chapters/31.md",
+      "title": "Про новогоднюю ёлку и опасность",
+      "date": "2026-12-11",
+      "words": 804,
+      "readMinutes": 5,
+      "illustration": "assets/chapter-31.png"
     }
   ],
-  "totalWords": 22599,
-  "totalReadMinutes": 134
+  "totalWords": 23403,
+  "totalReadMinutes": 139
 }
