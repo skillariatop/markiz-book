@@ -247,8 +247,16 @@
       "words": 804,
       "readMinutes": 5,
       "illustration": "assets/chapter-31.png"
+    },
+    {
+      "file": "chapters/32.md",
+      "title": "Про зимнюю стужу и тепло дома",
+      "date": "2026-12-12",
+      "words": 1078,
+      "readMinutes": 6,
+      "illustration": "assets/chapter-32.png"
     }
   ],
-  "totalWords": 23403,
-  "totalReadMinutes": 139
+  "totalWords": 24481,
+  "totalReadMinutes": 145
 }
