@@ -287,8 +287,16 @@
       "words": 877,
       "readMinutes": 5,
       "illustration": "assets/chapter-36.png"
+    },
+    {
+      "file": "chapters/37.md",
+      "title": "Про список желаний на новый год",
+      "date": "2026-12-15",
+      "words": 1451,
+      "readMinutes": 9,
+      "illustration": "assets/chapter-37.png"
     }
   ],
-  "totalWords": 28073,
-  "totalReadMinutes": 167
+  "totalWords": 29524,
+  "totalReadMinutes": 176
 }
