@@ -260,8 +260,8 @@
       "file": "chapters/33.md",
       "title": "Про подарки и ожидание чуда",
       "date": "2026-12-13",
-      "words": 0,
-      "readMinutes": 1,
+      "words": 701,
+      "readMinutes": 4,
       "illustration": "assets/chapter-33.png"
     },
     {
@@ -289,6 +289,6 @@
       "illustration": "assets/chapter-36.png"
     }
   ],
-  "totalWords": 27372,
-  "totalReadMinutes": 164
+  "totalWords": 28073,
+  "totalReadMinutes": 167
 }
