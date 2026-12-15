@@ -263,8 +263,16 @@
       "words": 0,
       "readMinutes": 1,
       "illustration": "assets/chapter-33.png"
+    },
+    {
+      "file": "chapters/34.md",
+      "title": "Про оливье и семейные традиции",
+      "date": "2026-12-15",
+      "words": 1104,
+      "readMinutes": 7,
+      "illustration": "assets/chapter-34.png"
     }
   ],
-  "totalWords": 24481,
-  "totalReadMinutes": 146
+  "totalWords": 25585,
+  "totalReadMinutes": 153
 }
