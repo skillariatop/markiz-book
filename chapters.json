@@ -279,8 +279,16 @@
       "words": 910,
       "readMinutes": 6,
       "illustration": "assets/chapter-35.png"
+    },
+    {
+      "file": "chapters/36.md",
+      "title": "Про утро после праздника и тишину",
+      "date": "2026-12-15",
+      "words": 877,
+      "readMinutes": 5,
+      "illustration": "assets/chapter-36.png"
     }
   ],
-  "totalWords": 26495,
-  "totalReadMinutes": 159
+  "totalWords": 27372,
+  "totalReadMinutes": 164
 }
