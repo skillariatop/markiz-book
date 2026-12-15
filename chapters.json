@@ -271,8 +271,16 @@
       "words": 1104,
       "readMinutes": 7,
       "illustration": "assets/chapter-34.png"
+    },
+    {
+      "file": "chapters/35.md",
+      "title": "Про салют и страх громких звуков",
+      "date": "2026-12-15",
+      "words": 910,
+      "readMinutes": 6,
+      "illustration": "assets/chapter-35.png"
     }
   ],
-  "totalWords": 25585,
-  "totalReadMinutes": 153
+  "totalWords": 26495,
+  "totalReadMinutes": 159
 }
