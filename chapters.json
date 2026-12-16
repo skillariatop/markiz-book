@@ -295,8 +295,16 @@
       "words": 1451,
       "readMinutes": 9,
       "illustration": "assets/chapter-37.png"
+    },
+    {
+      "file": "chapters/38.md",
+      "title": "Про первую прогулку в новогодний лес",
+      "date": "2026-12-16",
+      "words": 872,
+      "readMinutes": 5,
+      "illustration": "assets/chapter-38.png"
     }
   ],
-  "totalWords": 29524,
-  "totalReadMinutes": 176
+  "totalWords": 30396,
+  "totalReadMinutes": 181
 }
