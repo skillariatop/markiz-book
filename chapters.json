@@ -303,8 +303,16 @@
       "words": 872,
       "readMinutes": 5,
       "illustration": "assets/chapter-38.png"
+    },
+    {
+      "file": "chapters/39.md",
+      "title": "Про ледяные узоры на стекле",
+      "date": "2026-12-19",
+      "words": 622,
+      "readMinutes": 4,
+      "illustration": "assets/chapter-39.png"
     }
   ],
-  "totalWords": 30396,
-  "totalReadMinutes": 181
+  "totalWords": 31018,
+  "totalReadMinutes": 185
 }
