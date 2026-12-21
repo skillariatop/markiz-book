@@ -311,8 +311,16 @@
       "words": 622,
       "readMinutes": 4,
       "illustration": "assets/chapter-39.png"
+    },
+    {
+      "file": "chapters/40.md",
+      "title": "Про горячий какао и уютные ночи",
+      "date": "2026-12-21",
+      "words": 776,
+      "readMinutes": 5,
+      "illustration": "assets/chapter-40.png"
     }
   ],
-  "totalWords": 31018,
-  "totalReadMinutes": 185
+  "totalWords": 31794,
+  "totalReadMinutes": 190
 }
